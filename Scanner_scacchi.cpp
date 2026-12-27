@@ -8,13 +8,18 @@ std::vector<std::string> MortiB;std::vector<std::string> MortiN;
 
 
 void Scanner() {
-	if (Nturno > 2) {
+      RiempieMostraVivi();
+        
+	
+}
+void RiempieMostraVivi(){
+		if (Nturno > 2) {
 
 		enorme = ViviB.size();
 		std::cout << enorme << "  nga   " << ViviB.size() << '\n';
 	}
-		if (q == true) {
-			ViviB.clear();
+		if (q == true) {                                          //parte del codice dedicato a riempire 
+			ViviB.clear();                                        //i vivi
 			ViviB.shrink_to_fit();
 			MortiB.clear();
 			MortiB.shrink_to_fit();
@@ -26,7 +31,7 @@ void Scanner() {
 			MortiN.shrink_to_fit();
 		}
 	if (q == 1) {
-		for (i = 0;i < 8;i++) {                                    //riempie i vivi
+		for (i = 0;i < 8;i++) {                                    
 			for (a = 0;a < 8;a++) {
 				for (z = 0;z < 9;z++) {
 					if (Castagna[i][a] == Bianchi[z]) {
@@ -40,9 +45,9 @@ void Scanner() {
 	}
 	
 	if (q == 0) {
-		for (i = 0;i < 8;i++) {             //riempie i vivi
+		for (i = 0;i < 8;i++) {            
 			for (a = 0;a < 8;a++) {
-				for (z = 0;z < 9;z++) {                  //non è lui
+				for (z = 0;z < 9;z++) {               
 
 					if (Castagna[i][a] == Neri[z]) {
 						ViviN.push_back(Neri[z]);
@@ -98,6 +103,4 @@ void Scanner() {
 	}
 	contoviviB = 0;
 	contoviviN = 0;
-
-	
 }
