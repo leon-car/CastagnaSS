@@ -5,10 +5,12 @@
 
 std::vector<std::string> ViviB;;std::vector<std::string> ViviN;
 std::vector<std::string> MortiB;std::vector<std::string> MortiN;
+std::vector<std::string> PezziePosizione(0);
 
 
 void Scanner() {
       RiempieMostraVivi();
+	  ScannerPosizionePezzi();
         
 	
 }
@@ -104,3 +106,36 @@ void RiempieMostraVivi(){
 	contoviviB = 0;
 	contoviviN = 0;
 }
+void ScannerPosizionePezzi(){
+	enorme=0;
+	for (i=0;i<9;++i)
+	{
+		for(int a=0;a<9;++a)
+		{
+			if(Castagna[i][a]!=Bianchi[9]){
+				for(int h=0;h<9;++h){
+					if(Castagna[i][a]==Bianchi[h]){
+                       PezziePosizione.push_back(Bianchi[h]+lettere[a]+numeri[i]);
+					   enorme++;
+					}
+					if(Castagna[i][a]==Neri[h]){
+						PezziePosizione.push_back(Neri[h]+lettere[a]+numeri[i]);
+						enorme++;
+					}
+				}
+			}
+		}
+	}
+	/*for(i=0;i<enorme;i++){
+		std::cout<<PezziePosizione[i]<<'\n';
+	} questo serve a mostrare il
+	 vector se ti serve :-)*/
+}
+//void OrdinamentoVivi(){
+//	for(i=0;i<ViviB.size();++i)
+	//{
+	//	if(ViviB[i][0]==Bianchi[0][0]){
+			
+
+	
+//}

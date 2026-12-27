@@ -28,4 +28,7 @@ void MuoviCavalloB(); void MuoviCavalloN();
 void MuoviAlfieriB(); void MuoviAlfieriN();
 
 void MuoviAlfieriB();void MuoviAlfieriN();
+//da qui in poi solo funzioni dello scanner
 void Scanner();
+  void RiempieMostraVivi();
+	  void ScannerPosizionePezzi();
